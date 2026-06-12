@@ -9,9 +9,9 @@ print_tokenizer=False
 print("[bold green] CALCULATOR [/bold green]")
 try: 
     while True:
-        islem = Prompt.ask("\n[yellow]Enter Command -->[/yellow]")
-        islem = islem.upper()
-        tokens = tokenize(islem, print_tokenizer)
+        action = Prompt.ask("\n[yellow]Enter Command -->[/yellow]")
+        action = action.upper()
+        tokens = tokenize(action, print_tokenizer)
         todo = interpret(tokens)
         execute(todo)
 except KeyboardInterrupt as e:
